@@ -1,0 +1,15 @@
+# ===== 本地工具与私有目录（不随库开源）=====
+.claude/
+.mimosa/
+.workbuddy/
+__pycache__/
+
+# ===== 原始素材与构建中间产物（不随库开源）=====
+_素材/
+_*.json
+*.docx
+*.zip
+
+# ===== Obsidian 个人工作区状态 =====
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
